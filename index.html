@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JeraulCodeur</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header">
+        <h1>Jcodeur</h1>
+        <nav>
+            <a href="#section1">Accueil</a>
+            <a href="#section2">Quiz</a>
+            <a href="#section3">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<div class="contenair">
+    <section id="section1">
+        <h1 id="texte"></h1>
+        <p>Développeur Web | HTML - CSS - JavaScript</p>
+        <h2>Apprends le Web avec des Quiz</h2>
+    </section>
+</div>
+
+<div class="quiz">
+    <section id="section2">
+        <h2>Choisissez un Quiz</h2>
+
+        <div class="html">
+            <img src="html.jpg.png" alt="Quiz HTML">
+            <p>Testez vos bases en HTML</p>
+            <a href="quiz-html.html">
+                <button>Commencer</button>
+            </a>
+        </div>
+
+        <div class="css">
+            <img src="css.png" alt="Quiz CSS">
+            <p>Vérifiez vos connaissances en CSS</p>
+            <a href="quiz-css.html">
+                <button>Commencer</button>
+            </a>
+        </div>
+
+        <div class="javas">
+            <img src="javas.png" alt="Quiz JavaScript">
+            <p>Défiez-vous sur JavaScript</p>
+            <a href="quiz-javascript.html">
+                <button>Commencer</button>
+            </a>
+        </div>
+    </section>
+</div>
+
+<div class="contact">
+    <section id="section3">
+        <h2>Contact</h2>
+        <p>Des questions ? Des conseils ? Des propositions ?</p>
+
+        <form action="https://formsubmit.co/bakalanzabajeraul@gmail.com" method="POST">
+            <input type="text" placeholder="Ton nom" required>
+            <input type="email" placeholder="Ton email" required>
+            <input type="text" placeholder="Sujet" required>
+            <textarea placeholder="Message" required></textarea>
+            <input id="submit" type="submit" value="Envoyer">
+        </form>
+    </section>
+</div>
+
+<footer>
+    <h3>Jcodeur</h3>
+    <p>Améliorez vos compétences en HTML, CSS et JavaScript</p>
+    <div class="footer-bottom">
+        ©2026 Jcodeur - Tous droits réservés.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
